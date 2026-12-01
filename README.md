@@ -9,7 +9,7 @@ Software engineer in Buenos Aires. I've been writing React and TypeScript for 8 
 
 **What I use**
 
-[![Stack](https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,nestjs,tailwind,postgres,graphql,jest,docker)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=react,angular,nextjs,ts,nodejs,nestjs,tailwind,postgres,graphql,jest,docker,figma)](https://skillicons.dev)
 
 **Where to find me**
 
