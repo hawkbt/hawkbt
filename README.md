@@ -11,6 +11,10 @@ Software engineer in Buenos Aires. I've been writing React and TypeScript for 8 
 
 [![Stack](https://skillicons.dev/icons?i=react,angular,nextjs,ts,nodejs,nestjs,tailwind,postgres,graphql,jest,docker,figma)](https://skillicons.dev)
 
+**Off the clock**
+
+Dota 2, Counter-Strike and pretty much any other game. I built a muscle map, but I still hate burpees.
+
 **Where to find me**
 
 [LinkedIn](https://www.linkedin.com/in/jaseb-meza) · Buenos Aires, GMT-3, overlaps with US hours
