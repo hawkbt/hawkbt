@@ -1,6 +1,6 @@
 ### Hi, I'm Jaseb
 
-Frontend engineer in Buenos Aires. I've been writing React and TypeScript for 8 years, mostly remote for US teams: design systems, data dashboards, patient portals, and right now a full rebrand of an ads platform for a big tech client.
+Software engineer in Buenos Aires. I've been writing React and TypeScript for 8 years, mostly remote for US teams: design systems, data dashboards, patient portals, and right now a full rebrand of an ads platform for a big tech client.
 
 **What I'm building**
 
